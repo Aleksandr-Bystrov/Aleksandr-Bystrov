@@ -1,4 +1,5 @@
 ## Hi there 👋
+I'm Aleksandr Bystrov, python backend developer from Moscow.
 
 <!--
 **Aleksandr-Bystrov/Aleksandr-Bystrov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
